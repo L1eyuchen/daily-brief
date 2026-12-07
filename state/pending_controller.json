@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "cover": "https://i0.wp.com/playday.one/wp-content/uploads/2026/12/08_Blue_Wireless_Mode-scaled.png?fit=2048%2C1152&amp;ssl=1",
+    "eta": "",
+    "fact": "",
+    "hit_names": [
+      "新游定档 / 发售",
+      "平台硬件变动",
+      "竞品新品 / 降价"
+    ],
+    "hits": [
+      "new_release",
+      "hardware",
+      "competitor"
+    ],
+    "judged_by": "rule",
+    "key": "d9f82101149743d1a1eb9e5de17827e19bbec410",
+    "level": "",
+    "link": "https://playday.one/2026/12/07/the-backbone-neo-looks-good-in-playstation-out-now/",
+    "published": "2026-12-07T00:44:53+00:00",
+    "slot": "",
+    "source": "xboxera",
+    "source_name": "XboxEra",
+    "summary": "Last Thursday, hardware and accessory maker Backbone launched their “Backbone Neo” controller, a device built in partnership with Sony’s PlayStation and in direct response to feedback from the company’s “Backbone Pro”. The “Backbone Neo – PlayStation® Edition”",
+    "tier": 2,
+    "title": "The ‘Backbone Neo’ Looks Good in PlayStation, Out Now",
+    "track": "controller",
+    "verdict": ""
+  }
+]
