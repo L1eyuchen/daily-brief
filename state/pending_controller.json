@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "cover": "https://www.gamingonlinux.com/uploads/tagline_gallery/ge-proton_gol2.webp",
+    "eta": "即时",
+    "fact": "GE-Proton 11-18改进手柄与Wayland支持",
+    "hit_names": [
+      "新游定档 / 发售",
+      "竞品新品 / 降价"
+    ],
+    "hits": [
+      "new_release",
+      "competitor"
+    ],
+    "judged_by": "ai",
+    "key": "6def4035035d01f8f10cee71e95fc3a75f111c8e",
+    "level": "high",
+    "link": "https://store.steampowered.com/news/group/4218320/view/737064457493022157",
+    "published": "2026-12-12T14:21:12+00:00",
+    "score": 2,
+    "slot": "小黑盒+图文+SteamOS手柄兼容实测方向",
+    "source": "steamnews",
+    "source_name": "Steam 官方博客",
+    "summary": "GE-Proton 11-18 is out now as the latest community-maintained compatibility layer to run even more Windows games on SteamOS / Linux. Read the full article here: https://www.gamingonlinux.com/2026/12/ge-proton-11-18-brings-improvements-for-controllers-wayland-v",
+    "tier": 2,
+    "title": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback",
+    "track": "controller",
+    "verdict": "兼容层手柄改进，直接影响SteamOS外设话术"
+  }
+]
