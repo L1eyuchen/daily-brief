@@ -25,5 +25,30 @@
     "title": "GE-Proton 11-18 brings improvements for Controllers, Wayland, Video Playback",
     "track": "controller",
     "verdict": "兼容层手柄改进，直接影响SteamOS外设话术"
+  },
+  {
+    "cover": "https://images.nintendolife.com/90a3d70108c7f/large.jpg",
+    "eta": "3天内",
+    "fact": "8BitDo Arcade Controller Pro登陆Switch 1&2，被评近乎完美",
+    "hit_names": [
+      "竞品新品 / 降价"
+    ],
+    "hits": [
+      "competitor"
+    ],
+    "judged_by": "ai",
+    "key": "f772c4634329114519b31951a83466e9c48cb377",
+    "level": "high",
+    "link": "https://www.nintendolife.com/reviews/8bitdo-arcade-controller-pro-for-switch-1-and-2-a-near-perfect-option-for-most-people",
+    "published": "2026-12-12T16:00:00+00:00",
+    "score": 2,
+    "slot": "小黑盒图文+8BitDo街机控制器对位表",
+    "source": "nintendolife",
+    "source_name": "Nintendo Life",
+    "summary": "The new GOAT? 8BitDo’s original Arcade Controller is, in my opinion, the best option for those looking to dip their toes into the world of leverless controllers. It’s wireless, it’s affordable, and it’s quite the looker – the perfect entry point, then. Until n",
+    "tier": 2,
+    "title": "Review: 8BitDo Arcade Controller Pro For Switch 1 & 2 - A Near-Perfect Option For Most People",
+    "track": "controller",
+    "verdict": "竞品新品，需做对位表与参数对比"
   }
 ]
