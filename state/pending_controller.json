@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "cover": "https://images.nintendolife.com/b21f17d967894/large.jpg",
+    "eta": "本周",
+    "fact": "8BitDo GC蓝牙手柄评测，有恼人小毛病",
+    "hit_names": [
+      "竞品新品 / 降价"
+    ],
+    "hits": [
+      "competitor"
+    ],
+    "judged_by": "ai",
+    "key": "9b82481fae7391d9d0ac7055303615ebe8514e18",
+    "level": "high",
+    "link": "https://www.nintendolife.com/reviews/8bitdo-gc-bluetooth-gamepad-for-switch-1-and-2-a-faithful-recreation-with-some-annoying-quirks",
+    "published": "2026-12-16T18:00:00+00:00",
+    "score": 2,
+    "slot": "小黑盒/TapTap图文：竞品对位表",
+    "source": "nintendolife",
+    "source_name": "Nintendo Life",
+    "summary": "Dual functionality. After Nintendo released its official wireless GameCube pad for NSO, it seemed only a matter of time until third parties started to launch their own. 8BitDo, known for its work in recreating classic controllers with modern features, has just",
+    "tier": 2,
+    "title": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
+    "track": "controller",
+    "verdict": "竞品新品，可做对位表与自家GC布局手柄对比"
+  }
+]
