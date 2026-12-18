@@ -23,5 +23,31 @@
     "title": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
     "track": "controller",
     "verdict": "竞品新品，可做对位表与自家GC布局手柄对比"
+  },
+  {
+    "cover": "https://live.staticflickr.com/65535/55703360320_b8540c10d0_k.jpg",
+    "eta": "",
+    "fact": "",
+    "hit_names": [
+      "平台硬件变动",
+      "竞品新品 / 降价"
+    ],
+    "hits": [
+      "hardware",
+      "competitor"
+    ],
+    "judged_by": "rule",
+    "key": "df51b74c7c1c7ef1f22df729432dfac4c6b1314d",
+    "level": "",
+    "link": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
+    "published": "2026-12-17T13:00:05+00:00",
+    "slot": "",
+    "source": "psblog",
+    "source_name": "PlayStation Blog",
+    "summary": "When you’re immersed in a game, you probably don’t think much about the hardware’s build. You hit the power button, it boots up, and the controller responds instantly to every input. Whether it’s a sweltering summer day or a freezing winter night, during hours",
+    "tier": 2,
+    "title": "An inside look at how PS5 is tested for quality and reliability",
+    "track": "controller",
+    "verdict": ""
   }
 ]
