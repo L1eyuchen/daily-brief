@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "cover": "https://cdn.mos.cms.futurecdn.net/vQgUxrYBRzRRtQcfQmAXgB-1920-80.jpg",
+    "eta": "即时",
+    "fact": "PC Gamer盘点廉价PC手柄优惠",
+    "hit_names": [
+      "竞品新品 / 降价"
+    ],
+    "hits": [
+      "competitor"
+    ],
+    "judged_by": "ai",
+    "key": "81ce39f61488917dd54b48707faba2f9ad7869e0",
+    "level": "high",
+    "link": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
+    "published": "2026-12-23T11:23:38+00:00",
+    "score": 2,
+    "slot": "小黑盒图文：廉价PC手柄竞品对位表",
+    "source": "pcgamer",
+    "source_name": "PC Gamer",
+    "summary": "Kick back and ditch the mouse and keyboard with these gamepad deals.",
+    "tier": 2,
+    "title": "Best cheap PC controller deals",
+    "track": "controller",
+    "verdict": "竞品降价信息，可直接做对位表与价格对比"
+  }
+]
