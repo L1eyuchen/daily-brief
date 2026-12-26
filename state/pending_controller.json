@@ -23,5 +23,32 @@
     "title": "Best cheap PC controller deals",
     "track": "controller",
     "verdict": "竞品降价信息，可直接做对位表与价格对比"
+  },
+  {
+    "cover": "https://cdn.mos.cms.futurecdn.net/VPMrSuhzLgYJsqYZSQSkFQ-1920-80.png",
+    "eta": "近期",
+    "fact": "PC Gamer 2026年度最佳手柄为GameSir Nova Lite 2",
+    "hit_names": [
+      "平台硬件变动",
+      "竞品新品 / 降价"
+    ],
+    "hits": [
+      "hardware",
+      "competitor"
+    ],
+    "judged_by": "ai",
+    "key": "fe24be2a1f07a5ea8b2b40cc3cd8b4db385a3740",
+    "level": "high",
+    "link": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
+    "published": "2026-12-25T14:00:00+00:00",
+    "score": 2,
+    "slot": "小黑盒+图文：Nova Lite 2 获奖与竞品对位表",
+    "source": "pcgamer",
+    "source_name": "PC Gamer",
+    "summary": "A win for budget gear.",
+    "tier": 2,
+    "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
+    "track": "controller",
+    "verdict": "自家产品获奖，可做品牌背书与竞品对位内容"
   }
 ]
